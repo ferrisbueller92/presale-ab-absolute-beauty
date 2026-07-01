@@ -1,0 +1,51 @@
+/* AB ABSOLUTE BEAUTY — design tokens.
+   Palette: warm sage / eucalyptus green + soft nude / cream + brushed gold.
+   Calm, refined, spa-spa. Distinct from: Ipoh (dark charcoal+brass), Swimaster (aqua),
+   Ellie's (pastel sage — this is richer/deeper), PT (rose), Fencing (earth).
+   Composition note: CENTERED hero (≠ left-aligned barber builds). */
+:root{
+  /* palette — spa warmth */
+  --cream:        #FAF6F1;   /* primary background, lightest warm white */
+  --cream-2:      #F3EDE4;   /* section alt, slightly deeper */
+  --nude:         #E8D5C4;   /* warm skin-tone nude accent surface */
+  --nude-soft:    #F0E5D9;   /* very soft nude for cards */
+  --sage:         #7B9E87;   /* eucalyptus green — signature accent */
+  --sage-deep:    #526A5B;   /* deeper sage for hover / depth */
+  --sage-muted:   #A8C0AF;   /* light sage tint for backgrounds */
+  --gold:         #C9A96E;   /* brushed gold — highlight */
+  --gold-deep:    #A8824B;   /* deeper gold for text */
+  --gold-light:   #E2CC9A;   /* pale gold for subtle highlights */
+  --paper:        #FFFFFF;
+  --ink:          #2A2320;   /* rich warm near-black for body text */
+  --ink-soft:     #7A6F68;   /* muted ink for supporting text */
+  --ink-xsoft:    #B0A49B;   /* very muted — captions, labels */
+  --line:         rgba(42,35,32,.08);
+  --line-soft:    rgba(42,35,32,.05);
+  --sage-line:    rgba(123,158,135,.18);
+
+  /* type — elegant serif display + clean geometric body */
+  --f-display: "Playfair Display", "Georgia", serif;
+  --f-body:    "Jost", "Helvetica Neue", Arial, sans-serif;
+  --t-hero:    clamp(3.2rem, 7.5vw, 6.5rem);
+  --t-h2:      clamp(2rem, 4.5vw, 3.4rem);
+  --t-h3:      clamp(1.15rem, 2vw, 1.45rem);
+  --t-body:    1.05rem;
+  --t-kicker:  .68rem;
+
+  /* spacing */
+  --s-2:.5rem; --s-3:.85rem; --s-4:1.4rem; --s-5:2.2rem; --s-6:3.4rem; --s-7:clamp(4rem,9vw,7rem);
+  --maxw: 1160px;
+
+  /* radii — soft, refined */
+  --r-xs: 3px; --r-sm:8px; --r-md:14px; --r-lg:22px; --r-pill:999px;
+
+  /* shadows — light, airy */
+  --shadow-soft: 0 18px 50px -24px rgba(42,35,32,.18);
+  --shadow-card: 0 8px 28px -14px rgba(42,35,32,.14);
+  --shadow-gold: 0 6px 22px -10px rgba(169,130,75,.25);
+
+  /* motion */
+  --dur: .5s;
+  --ease: cubic-bezier(.22,1,.36,1);
+  --ease-out: cubic-bezier(.16,1,.3,1);
+}
